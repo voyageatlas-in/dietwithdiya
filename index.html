@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diet with Diya — Small Plates, Big Change</title>
+<meta name="description" content="Gentle, science-based nutrition guidance by Diya, final-year dietetics and nutrition student. Build your balanced plate, journal your habits, and start with a free 7-day gentle guide.">
+<meta name="robots" content="noindex, nofollow"><!-- Draft phase: keep out of search results until Diya approves launch. Remove this line at public launch. -->
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --bg:#FBF5EA; --surface:#FFFDF8; --surface2:#F3EAD8; --ink:#22312A; --muted:#5F6F66;
+    --green:#1E4D3B; --leaf:#4C956C; --peach:#D96F26; --line:#E3D5BE; --chip:#EEF5EC;
+    --shadow:0 10px 30px rgba(30,77,59,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#122019; --surface:#1A2B21; --surface2:#22362A; --ink:#F2EBDD; --muted:#B9C4B4;
+      --green:#9FD3AE; --leaf:#7FBF92; --peach:#F0A35E; --line:#33503D; --chip:#24382B;
+      --shadow:0 10px 30px rgba(0,0,0,.35);}
+  }
+  html[data-theme="dark"]{--bg:#122019; --surface:#1A2B21; --surface2:#22362A; --ink:#F2EBDD; --muted:#B9C4B4;
+    --green:#9FD3AE; --leaf:#7FBF92; --peach:#F0A35E; --line:#33503D; --chip:#24382B;
+    --shadow:0 10px 30px rgba(0,0,0,.35);}
+  html[data-theme="light"]{--bg:#FBF5EA; --surface:#FFFDF8; --surface2:#F3EAD8; --ink:#22312A; --muted:#5F6F66;
+    --green:#1E4D3B; --leaf:#4C956C; --peach:#D96F26; --line:#E3D5BE; --chip:#EEF5EC;
+    --shadow:0 10px 30px rgba(30,77,59,.10);}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.55;
+    background-image:radial-gradient(var(--line) 1px, transparent 1px);background-size:22px 22px;}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .4em}
+  h1{font-size:clamp(2rem,6vw,3.4rem)}
+  h2{font-size:clamp(1.5rem,4vw,2.2rem)}
+  h3{font-size:1.15rem}
+  p{margin:.4em 0}
+  a{color:var(--green)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 18px 48px}
+  .ribbon{background:var(--green);color:#FFF7E8;text-align:center;font-size:.82rem;padding:8px 12px}
+  html[data-theme="dark"] .ribbon{color:#122019}
+  @media (prefers-color-scheme: dark){.ribbon{color:#122019}}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 6px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-size:1.25rem;color:var(--ink);text-decoration:none}
+  .logo svg{flex:0 0 auto}
+  nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.95rem}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--green)}
+  .btn{display:inline-block;border:2px solid var(--green);background:var(--green);color:#FFF7E8;
+    padding:11px 20px;border-radius:999px;font-weight:600;text-decoration:none;cursor:pointer;font-size:1rem}
+  html[data-theme="dark"] .btn{color:#122019}
+  @media (prefers-color-scheme: dark){.btn{color:#122019}}
+  .btn.ghost{background:transparent;color:var(--green)}
+  .btn.small{padding:8px 16px;font-size:.92rem}
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center;padding:26px 0 8px}
+  @media (max-width:720px){.hero{grid-template-columns:1fr}}
+  .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--peach);font-weight:700}
+  .hero p.lead{font-size:1.12rem;color:var(--muted)}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .journal-card{transform:rotate(1.2deg);background-image:repeating-linear-gradient(transparent,transparent 27px,var(--line) 28px)}
+  .sticker{display:inline-block;background:var(--surface2);border:1.5px dashed var(--peach);color:var(--ink);
+    border-radius:999px;padding:3px 12px;font-size:.82rem;transform:rotate(-2deg)}
+  .strip{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 4px}
+  .strip span{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.9rem}
+  section{margin-top:38px}
+  .section-head{margin-bottom:14px}
+  .section-head p{color:var(--muted);max-width:640px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .ph{display:inline-block;border:1.5px dotted var(--peach);border-radius:8px;padding:1px 8px;font-size:.85rem;color:var(--peach);font-weight:600}
+  /* Plate tool */
+  .plate-flex{display:grid;grid-template-columns:280px 1fr;gap:22px;align-items:start}
+  @media (max-width:720px){.plate-flex{grid-template-columns:1fr}}
+  .plate{width:260px;height:260px;border-radius:50%;margin:0 auto;position:relative;
+    background:var(--surface2);border:10px solid var(--surface);box-shadow:var(--shadow);overflow:hidden}
+  .plate .seg{position:absolute;inset:0;opacity:.14;transition:opacity .25s}
+  .plate .seg.on{opacity:.85}
+  .seg-veg{background:conic-gradient(from 0deg,var(--leaf) 0 50%,transparent 50% 100%)}
+  .seg-protein{background:conic-gradient(from 180deg,var(--peach) 0 25%,transparent 25% 100%)}
+  .seg-grain{background:conic-gradient(from 270deg,#E9C46A 0 25%,transparent 25% 100%)}
+  .plate .centre{position:absolute;inset:34%;background:var(--surface);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;text-align:center;font-family:Georgia,serif;
+    font-size:.9rem;padding:8px;border:1px solid var(--line)}
+  .cat{margin-bottom:12px}
+  .cat h4{margin:0 0 6px;font-size:.95rem;color:var(--green)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{border:1.5px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;
+    padding:7px 14px;cursor:pointer;font-size:.92rem}
+  .chip[aria-pressed="true"]{background:var(--green);color:#FFF7E8;border-color:var(--green)}
+  html[data-theme="dark"] .chip[aria-pressed="true"]{color:#122019}
+  @media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{color:#122019}}
+  .feedback{background:var(--surface2);border-radius:12px;padding:12px 16px;margin-top:10px}
+  .presets{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+  .presets span{font-weight:600;color:var(--green)}
+  .nutri{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .nutri h4{margin:0 0 10px;color:var(--green);font-size:1rem}
+  .nrow{display:grid;grid-template-columns:86px 1fr 92px;gap:10px;align-items:center;margin:7px 0;font-size:.9rem}
+  .nbar{height:10px;background:var(--surface2);border-radius:999px;overflow:hidden}
+  .nfill{height:100%;background:var(--leaf);border-radius:999px;transition:width .3s}
+  .nfill.peach{background:var(--peach)}
+  .sel-item{display:flex;align-items:center;gap:8px;justify-content:space-between;
+    background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:7px 0}
+  .sel-item .meta{font-size:.82rem;color:var(--muted)}
+  .qty{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+  .qbtn{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--green);background:var(--surface);
+    color:var(--green);cursor:pointer;font-size:1rem;font-weight:700;line-height:1}
+  .qval{min-width:52px;text-align:center;font-weight:600;font-size:.9rem}
+  .note{font-size:.82rem;color:var(--muted)}
+  /* Journal tracker */
+  .days{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .day{width:44px;height:44px;border-radius:50%;border:2px dashed var(--leaf);background:var(--surface);
+    color:var(--ink);cursor:pointer;font-weight:600}
+  .day[aria-pressed="true"]{background:var(--leaf);color:#fff;border-style:solid}
+  .prompt{font-family:Georgia,serif;font-style:italic}
+  /* Myth cards */
+  .myth .answer{display:none;margin-top:8px;color:var(--muted)}
+  .myth.open .answer{display:block}
+  /* Guide */
+  .guide-list{margin:10px 0 0;padding-left:20px}
+  .guide-list li{margin:7px 0}
+  .about-flex{display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:start}
+  @media (max-width:640px){.about-flex{grid-template-columns:1fr}}
+  .portrait{background:var(--surface2);border:2px dashed var(--leaf);border-radius:18px;padding:26px 14px;text-align:center}
+  .topics{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .topics span{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.92rem}
+  details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+  .wave{display:block;width:100%;height:22px;margin:26px 0 0}
+</style>
+</head>
+<body>
+<div class="ribbon">Private draft preview — dotted tags are placeholders Diya can swap later. Not launched yet.</div>
+<div class="wrap">
+<header>
+  <a class="logo" href="#top" aria-label="Diet with Diya home">
+    <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15" stroke="currentColor" stroke-width="2.5"/><path d="M17 6c3 3.5 3 7 0 10-3-3-3-6.5 0-10z" fill="currentColor"/><path d="M9 21c4 3 12 3 16 0" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+    Diet with Diya
+  </a>
+  <nav>
+    <a href="#plate">Build your plate</a>
+    <a href="#journal">Journal</a>
+    <a href="#learn">Learn</a>
+    <a href="#about">About</a>
+    <a href="#work">Work with me</a>
+  </nav>
+</header>
+
+<div class="hero" id="top">
+  <div>
+    <p class="eyebrow">Nutrition, made gentle</p>
+    <h1>Small plates.<br>Big change.</h1>
+    <p class="lead">Hi, I’m Diya — a final-year dietetics, nutrition and food science student who believes healthy eating should feel kind, not punishing. No crash diets. No guilt. Just small, steady steps with the food you already love.</p>
+    <div class="cta-row">
+      <a class="btn" href="#plate">Build your plate</a>
+      <a class="btn ghost" href="#guide">Free 7-day gentle start</a>
+    </div>
+    <div class="strip">
+      <span>Science-based</span><span>No crash diets</span><span>Indian home-food friendly</span><span>Student-budget friendly</span>
+    </div>
+  </div>
+  <div class="card journal-card" aria-label="A page from Diya's food journal">
+    <span class="sticker">From my journal</span>
+    <p class="prompt" style="margin-top:12px">“Today I ate slowly. I added one extra vegetable. My energy at 4 pm felt steadier — small win, noted.”</p>
+    <p style="color:var(--muted)">This is how change actually looks: one honest line a day. On this site you’ll find tools to journal your food, build a balanced plate, and learn one small thing at a time.</p>
+    <p><span class="ph">Diya’s photo goes here — her choice</span></p>
+  </div>
+</div>
+
+<svg class="wave" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5 Q 12.5 0 25 5 T 50 5 T 75 5 T 100 5" fill="none" stroke="var(--leaf)" stroke-width="1.6"/></svg>
+
+<section id="plate">
+  <div class="section-head">
+    <h2>Build your balanced plate</h2>
+    <p>Tap foods to add them, adjust the quantity, and watch your plate’s nutrition add up — energy, protein, fibre and more. Aim for half vegetables, a quarter protein, and a quarter grains.</p>
+  </div>
+  <div class="card">
+    <div class="presets" role="group" aria-label="Sample plates">
+      <span>Try a sample plate:</span>
+      <button type="button" class="btn ghost small" data-preset="lunch">Balanced lunch</button>
+      <button type="button" class="btn ghost small" data-preset="breakfast">Hostel breakfast</button>
+      <button type="button" class="btn ghost small" data-preset="dinner">Light dinner</button>
+    </div>
+    <div class="plate-flex">
+      <div>
+        <div class="plate" aria-hidden="true">
+          <div class="seg seg-veg" id="seg-veg"></div>
+          <div class="seg seg-protein" id="seg-protein"></div>
+          <div class="seg seg-grain" id="seg-grain"></div>
+          <div class="centre">Your plate</div>
+        </div>
+        <div class="nutri">
+          <h4>What’s on your plate</h4>
+          <div id="nutri-rows"></div>
+          <p class="note">Bars show roughly how much of a day’s needs this plate covers (2,000 kcal, 50 g protein, 30 g fibre). Values are approximate, for learning — home cooking varies.</p>
+        </div>
+        <div class="feedback" id="plate-feedback" role="status">Start tapping foods — your plate will fill up here.</div>
+        <p style="text-align:center;margin-top:12px">
+          <button type="button" class="btn ghost small" id="plate-reset">Start again</button>
+          <button type="button" class="btn ghost small" id="plate-copy">Copy plate summary</button>
+        </p>
+      </div>
+      <div>
+        <div id="plate-cats"></div>
+        <h4 style="color:var(--green);margin:16px 0 6px">On your plate — adjust quantities</h4>
+        <div id="plate-list"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journal">
+  <div class="section-head">
+    <h2>Journal with Diya</h2>
+    <p>You don’t need a perfect diet — you need an honest notebook. Try one prompt a day, and tick off each day you show up. Seven small ticks beat one big promise.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <span class="sticker">Today’s prompt</span>
+      <p class="prompt" style="margin-top:10px">“What did I eat today that made me feel good — in body or in mood?”</p>
+      <p style="color:var(--muted)">Two lines is enough. Notice, don’t judge.</p>
+    </div>
+    <div class="card">
+      <span class="sticker">Energy check</span>
+      <p class="prompt" style="margin-top:10px">“When did my energy dip today — and what had I eaten before it?”</p>
+      <p style="color:var(--muted)">Patterns you can see are patterns you can change.</p>
+    </div>
+    <div class="card">
+      <span class="sticker">One gentle goal</span>
+      <p class="prompt" style="margin-top:10px">“Tomorrow, one small thing I’ll try is…”</p>
+      <p style="color:var(--muted)">A glass of water before breakfast counts. So does an extra handful of vegetables.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Your 7-day showing-up tracker</h3>
+    <p style="color:var(--muted)">Tap a day each time you journal, however briefly.</p>
+    <div class="days" id="journal-days" role="group" aria-label="Journal day tracker"></div>
+    <p id="journal-feedback" role="status" style="margin-top:10px">Day one is the hardest. Start today.</p>
+  </div>
+</section>
+
+<section id="student">
+  <div class="section-head">
+    <h2>The student corner</h2>
+    <p>Hostel food, tight budgets, exam weeks — eating well as a student is its own skill. Start here.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>Hostel &amp; PG survival</h3>
+      <p>Mess food is rarely perfect, so build around it: add a boiled egg or curd when you can, keep roasted peanuts or fruit in your bag, and never skip breakfast before a long day.</p>
+    </div>
+    <div class="card">
+      <h3>Protein on a budget</h3>
+      <p>Eggs, milk, curd, dal, soya chunks, peanuts and sprouted pulses give you real protein for very little money. One protein food at every meal is a great first rule.</p>
+    </div>
+    <div class="card">
+      <h3>Exam-week eating</h3>
+      <p>Your brain runs on steady fuel: regular meals, water within reach, and a planned snack beat all-night coffee and sugar crashes. Sleep is part of the diet too.</p>
+    </div>
+  </div>
+</section>
+
+<section id="learn">
+  <div class="section-head">
+    <h2>Learn in 60 seconds</h2>
+    <p>Short answers to the questions everyone asks. Tap a card to reveal the answer.</p>
+  </div>
+  <div class="grid" id="myths"></div>
+</section>
+
+<section id="guide">
+  <div class="section-head">
+    <h2>Free: your 7-day gentle start</h2>
+    <p>One small change a day for a week. No shopping list of exotic foods, no rules you’ll break by Thursday — just a kind first week.</p>
+  </div>
+  <div class="card">
+    <ol class="guide-list">
+      <li><strong>Day 1 — Water first.</strong> A glass of water when you wake up, and one before each meal.</li>
+      <li><strong>Day 2 — Breakfast, always.</strong> Anything with protein: egg, milk, sprouts, or yesterday’s leftovers done right.</li>
+      <li><strong>Day 3 — Add, don’t remove.</strong> Add one extra vegetable or fruit to a meal you already eat.</li>
+      <li><strong>Day 4 — Protein at every meal.</strong> Check each plate: is there dal, egg, curd, paneer, soya, fish or chicken?</li>
+      <li><strong>Day 5 — Eat slowly once.</strong> One meal today with no phone. Notice when you feel comfortably full.</li>
+      <li><strong>Day 6 — Smart snack swap.</strong> Replace one packaged snack with fruit, roasted peanuts, or buttermilk.</li>
+      <li><strong>Day 7 — Journal &amp; celebrate.</strong> Write what felt easier this week. Pick your favourite change to keep.</li>
+    </ol>
+    <p style="margin-top:14px"><span class="ph">Downloadable PDF version at launch</span></p>
+    <p style="color:var(--muted)">Finished the week? That’s the foundation. Everything else builds on it.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-head">
+    <h2>Hi, I’m Diya</h2>
+  </div>
+  <div class="card">
+    <div class="about-flex">
+      <div class="portrait" aria-label="Portrait placeholder">
+        <svg width="90" height="90" viewBox="0 0 90 90" fill="none" aria-hidden="true"><circle cx="45" cy="32" r="16" stroke="var(--leaf)" stroke-width="3"/><path d="M18 78c6-14 16-20 27-20s21 6 27 20" stroke="var(--leaf)" stroke-width="3" stroke-linecap="round"/><path d="M45 6c3 3 3 6 0 9-3-3-3-6 0-9z" fill="var(--peach)"/></svg>
+        <p><span class="ph">Diya’s photo — added with her approval</span></p>
+      </div>
+      <div>
+        <p>I’m in my final year of studying dietetics, nutrition and food science, and I started this page because I kept hearing the same thing from friends: <em>“I know I should eat better, I just don’t know where to start.”</em></p>
+        <p>My answer is always the same — start small, start kind, and start with food you actually enjoy. I love journaling and art, so you’ll find prompts, trackers and little drawings woven through everything here.</p>
+        <p><span class="ph">College name — to add</span> <span class="ph">Graduation year — to confirm</span> <span class="ph">Languages I consult in — to add</span></p>
+        <p style="color:var(--muted)">A note on honesty: I’m a final-year student, graduating soon. Everything here is educational guidance to help you build healthier habits — it isn’t medical advice, and if you have a medical condition, please keep your doctor in the loop too.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="section-head">
+    <h2>Work with me</h2>
+    <p>Consultations open soon, after graduation. Join the waitlist and be first to know — no spam, just one message when doors open.</p>
+  </div>
+  <div class="card">
+    <h3>Areas I’m passionate about</h3>
+    <div class="topics">
+      <span>Gentle weight management</span><span>PCOS-friendly routines</span><span>Gut health &amp; digestion</span>
+      <span>Student &amp; hostel nutrition</span><span>Blood-sugar-friendly eating</span><span>Everyday balanced eating</span>
+    </div>
+    <p style="margin-top:10px"><span class="ph">Final topic list — Diya’s choice</span></p>
+    <h3 style="margin-top:18px">How it will work</h3>
+    <p>1) Say hello and tell me your goal. 2) We chat about your routine, budget and the foods you love. 3) You get a personal plan built around your real life, with gentle follow-ups.</p>
+    <p style="margin-top:14px"><button type="button" class="btn" id="waitlist-btn">Join the waitlist — opening soon</button></p>
+    <p id="waitlist-note" role="status" style="color:var(--muted)"><span class="ph">Waitlist link (WhatsApp / Instagram DM) — added at launch</span></p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="section-head"><h2>Questions</h2></div>
+  <details>
+    <summary>Is this medical advice?</summary>
+    <p>No. This site offers educational nutrition guidance for building healthier habits. It doesn’t diagnose or treat medical conditions. If you have diabetes, thyroid issues, PCOS or any other condition, please also work with your doctor — good nutrition supports medical care, it doesn’t replace it.</p>
+  </details>
+  <details>
+    <summary>Do I have to give up rice, sweets or my favourite foods?</summary>
+    <p>No. The whole idea here is small plates and gentle swaps, not bans. Portions, balance and timing usually matter more than cutting out foods you love.</p>
+  </details>
+  <details>
+    <summary>Will consultations be online?</summary>
+    <p>Yes — online first, so you can join from anywhere. <span class="ph">City for in-person sessions — to add if offered</span></p>
+  </details>
+  <details>
+    <summary>When do consultations open?</summary>
+    <p>Soon after graduation. Join the waitlist above and you’ll be the first to know. Meanwhile, the free 7-day gentle start is yours to begin today.</p>
+  </details>
+</section>
+
+<footer>
+  <p><strong>Diet with Diya</strong> — small plates, big change.</p>
+  <p>Educational nutrition guidance by a final-year dietetics, nutrition and food science student. Not a substitute for medical advice.</p>
+  <p><span class="ph">Instagram handle — to add</span> <span class="ph">Contact email — to add</span></p>
+  <p>Private draft preview. Made with care, ready for Diya’s edits.</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  var defaults = { plateQty: {}, journal: [false,false,false,false,false,false,false], mythsOpen: [] };
+  var bridge = (typeof window !== "undefined" && window.hatchWidget && window.hatchWidget.getState) ? window.hatchWidget : null;
+  var state = bridge ? bridge.getState(defaults) : JSON.parse(JSON.stringify(defaults));
+  if(!state.plateQty){ state.plateQty = {}; }
+  if(state.plate && state.plate.length){ state.plate.forEach(function(n){ state.plateQty[n] = 1; }); delete state.plate; }
+  function save(next){ state = next; if(bridge){ bridge.setState(next); } render(); }
+  if(bridge){ window.addEventListener("hatch-widget-state", function(e){ if(e.detail && e.detail.state){ state = e.detail.state; render(); } }); }
+
+  /* Nutrition per standard serving: kcal, protein g, carbs g, fat g, fibre g (approximate, for learning) */
+  var CATS = [
+    {id:"veg", label:"Vegetables — fill half the plate", items:[
+      {n:"Mixed salad", s:"1 bowl (100 g)", k:25, p:1.5, c:5, f:0.2, fb:2},
+      {n:"Beans thoran", s:"1/2 cup (80 g)", k:70, p:2, c:8, f:3.5, fb:3},
+      {n:"Carrot", s:"1 medium (60 g)", k:25, p:0.5, c:6, f:0.1, fb:1.7},
+      {n:"Cucumber", s:"1/2 cucumber (100 g)", k:15, p:0.7, c:3.6, f:0.1, fb:0.5},
+      {n:"Leafy greens", s:"1/2 cup cooked", k:30, p:2.5, c:4, f:0.5, fb:2.5},
+      {n:"Sambar", s:"1 cup (240 ml)", k:130, p:6, c:18, f:4, fb:5}
+    ]},
+    {id:"fruit", label:"Fruits — nature’s dessert", items:[
+      {n:"Banana", s:"1 medium", k:105, p:1.3, c:27, f:0.4, fb:3.1},
+      {n:"Papaya", s:"1 cup", k:62, p:0.7, c:16, f:0.4, fb:2.5},
+      {n:"Guava", s:"1 medium", k:68, p:2.6, c:14, f:1, fb:5.4}
+    ]},
+    {id:"protein", label:"Protein — a quarter", items:[
+      {n:"Boiled egg", s:"1 egg", k:78, p:6.3, c:0.6, f:5.3, fb:0},
+      {n:"Dal", s:"1 cup cooked", k:200, p:15, c:35, f:2, fb:12},
+      {n:"Paneer", s:"50 g", k:150, p:9, c:2, f:12, fb:0},
+      {n:"Soya chunks", s:"50 g dry, cooked", k:170, p:26, c:15, f:0.5, fb:6},
+      {n:"Chicken curry", s:"100 g", k:190, p:24, c:4, f:9, fb:1},
+      {n:"Fish curry", s:"100 g", k:150, p:20, c:3, f:6, fb:0.5},
+      {n:"Sprouted pulses", s:"1 cup", k:120, p:8, c:20, f:1, fb:6}
+    ]},
+    {id:"grain", label:"Grains — a quarter", items:[
+      {n:"Cooked rice", s:"1 cup (150 g)", k:195, p:4, c:43, f:0.4, fb:0.6},
+      {n:"Roti", s:"1 piece", k:90, p:3, c:18, f:0.5, fb:2},
+      {n:"Idli", s:"2 pieces", k:130, p:4, c:26, f:0.5, fb:1.5},
+      {n:"Dosa", s:"1 medium", k:168, p:4, c:30, f:4, fb:2},
+      {n:"Puttu", s:"1 cup", k:200, p:4, c:42, f:1.5, fb:3},
+      {n:"Oats", s:"40 g dry", k:150, p:5, c:27, f:2.5, fb:4},
+      {n:"Upma", s:"1 cup", k:180, p:4, c:30, f:5, fb:3}
+    ]},
+    {id:"dairy", label:"Dairy & drinks", items:[
+      {n:"Milk", s:"200 ml", k:120, p:6.5, c:10, f:6, fb:0},
+      {n:"Curd", s:"100 g", k:60, p:3.5, c:4.7, f:3.3, fb:0},
+      {n:"Buttermilk", s:"200 ml", k:60, p:3, c:6, f:2, fb:0}
+    ]},
+    {id:"fat", label:"Healthy fats & flavour — a little", items:[
+      {n:"Peanuts", s:"30 g", k:170, p:7.8, c:5, f:14.5, fb:2.6},
+      {n:"Coconut chutney", s:"2 tbsp", k:90, p:1, c:3, f:8.5, fb:1.5},
+      {n:"Ghee", s:"1 tsp", k:45, p:0, c:0, f:5, fb:0},
+      {n:"Pickle", s:"1 tbsp", k:15, p:0.2, c:2, f:0.8, fb:0.5}
+    ]}
+  ];
+  var FOOD = {};
+  CATS.forEach(function(cat){ cat.items.forEach(function(it){ it.cat = cat.id; FOOD[it.n] = it; }); });
+  var PRESETS = {
+    lunch: {"Cooked rice":1, "Dal":1, "Beans thoran":1, "Mixed salad":1, "Curd":1},
+    breakfast: {"Idli":1, "Sambar":1, "Banana":1, "Milk":1},
+    dinner: {"Roti":2, "Dal":1, "Leafy greens":1, "Buttermilk":1}
+  };
+  var catsEl = document.getElementById("plate-cats");
+  CATS.forEach(function(cat){
+    var div = document.createElement("div"); div.className = "cat";
+    var h = document.createElement("h4"); h.textContent = cat.label; div.appendChild(h);
+    var chips = document.createElement("div"); chips.className = "chips";
+    cat.items.forEach(function(it){
+      var b = document.createElement("button"); b.type = "button"; b.className = "chip";
+      b.textContent = it.n; b.title = it.s + " · " + it.k + " kcal";
+      b.setAttribute("data-item", it.n);
+      b.setAttribute("aria-pressed", state.plateQty[it.n] ? "true" : "false");
+      b.addEventListener("click", function(){
+        var next = JSON.parse(JSON.stringify(state));
+        if(next.plateQty[it.n]){ delete next.plateQty[it.n]; } else { next.plateQty[it.n] = 1; }
+        save(next);
+      });
+      chips.appendChild(b);
+    });
+    div.appendChild(chips); catsEl.appendChild(div);
+  });
+  document.querySelectorAll("[data-preset]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var next = JSON.parse(JSON.stringify(state));
+      next.plateQty = JSON.parse(JSON.stringify(PRESETS[b.getAttribute("data-preset")]));
+      save(next);
+    });
+  });
+  document.getElementById("plate-reset").addEventListener("click", function(){
+    var next = JSON.parse(JSON.stringify(state)); next.plateQty = {}; save(next);
+  });
+  document.getElementById("plate-copy").addEventListener("click", function(){
+    var lines = ["My plate — Diet with Diya"];
+    var t = totals();
+    Object.keys(state.plateQty).forEach(function(n){
+      lines.push("- " + n + " x" + fmtQty(state.plateQty[n]) + " (" + FOOD[n].s + ")");
+    });
+    lines.push("Energy " + Math.round(t.k) + " kcal · Protein " + r1(t.p) + " g · Carbs " + r1(t.c) + " g · Fat " + r1(t.f) + " g · Fibre " + r1(t.fb) + " g");
+    var text = lines.join("\n");
+    var fbEl = document.getElementById("plate-feedback");
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ fbEl.textContent = "Copied — paste it into your journal or share it with a friend."; },
+        function(){ fbEl.textContent = text; });
+    } else { fbEl.textContent = text; }
+  });
+  function r1(x){ return Math.round(x*10)/10; }
+  function fmtQty(q){ return (q % 1 === 0) ? String(q) : String(r1(q)); }
+  function totals(){
+    var t = {k:0,p:0,c:0,f:0,fb:0};
+    Object.keys(state.plateQty).forEach(function(n){
+      var it = FOOD[n]; if(!it) return; var q = state.plateQty[n];
+      t.k += it.k*q; t.p += it.p*q; t.c += it.c*q; t.f += it.f*q; t.fb += it.fb*q;
+    });
+    return t;
+  }
+
+  var daysEl = document.getElementById("journal-days");
+  ["M","T","W","T","F","S","S"].forEach(function(d, idx){
+    var b = document.createElement("button"); b.type = "button"; b.className = "day"; b.textContent = d;
+    b.setAttribute("aria-label", "Journal day " + (idx+1));
+    b.setAttribute("aria-pressed", state.journal[idx] ? "true" : "false");
+    b.addEventListener("click", function(){
+      var next = JSON.parse(JSON.stringify(state)); next.journal[idx] = !next.journal[idx]; save(next);
+    });
+    daysEl.appendChild(b);
+  });
+
+  var MYTHS = [
+    {q:"“Rice makes you gain weight.”", a:"Rice alone isn’t the villain — portions and what sits beside it matter more. A plate with vegetables, protein and a moderate portion of rice is a balanced meal, not a problem."},
+    {q:"“Skipping breakfast is fine.”", a:"For many people, skipping breakfast means low energy and bigger cravings later. A small protein-rich breakfast usually steadies the whole day. Notice how your body responds."},
+    {q:"“Healthy food is expensive.”", a:"Dal, eggs, soya, peanuts, seasonal vegetables and sprouts are some of the cheapest foods in the market — and among the most nutritious. Budget-friendly and healthy can be the same plate."},
+    {q:"“I need a perfect diet to see change.”", a:"No — you need a kind one you can repeat. One extra vegetable, one protein at breakfast, one honest journal line. Small plates, big change."}
+  ];
+  var mythsEl = document.getElementById("myths");
+  MYTHS.forEach(function(m, idx){
+    var card = document.createElement("div"); card.className = "card myth";
+    var h = document.createElement("h3"); h.textContent = m.q; card.appendChild(h);
+    var p = document.createElement("p"); p.className = "answer"; p.textContent = m.a; card.appendChild(p);
+    var b = document.createElement("button"); b.type = "button"; b.className = "btn ghost small";
+    b.textContent = "Reveal answer";
+    b.addEventListener("click", function(){
+      var next = JSON.parse(JSON.stringify(state));
+      var i = next.mythsOpen.indexOf(idx);
+      if(i >= 0){ next.mythsOpen.splice(i,1); } else { next.mythsOpen.push(idx); }
+      save(next);
+    });
+    card.appendChild(b); mythsEl.appendChild(card);
+  });
+
+  document.getElementById("waitlist-btn").addEventListener("click", function(){
+    document.getElementById("waitlist-note").textContent = "The waitlist link goes live with the site — Diya will add her WhatsApp or Instagram DM here.";
+  });
+
+  function render(){
+    document.querySelectorAll(".chip").forEach(function(b){
+      b.setAttribute("aria-pressed", state.plateQty[b.getAttribute("data-item")] ? "true" : "false");
+    });
+    var names = Object.keys(state.plateQty);
+    var has = {veg:false, protein:false, grain:false, fat:false};
+    names.forEach(function(n){ var it = FOOD[n]; if(!it) return;
+      if(it.cat === "veg" || it.cat === "fruit") has.veg = true;
+      if(it.cat === "protein" || it.cat === "dairy") has.protein = true;
+      if(it.cat === "grain") has.grain = true;
+      if(it.cat === "fat") has.fat = true;
+    });
+    document.getElementById("seg-veg").classList.toggle("on", has.veg);
+    document.getElementById("seg-protein").classList.toggle("on", has.protein);
+    document.getElementById("seg-grain").classList.toggle("on", has.grain);
+    var t = totals();
+    var rows = [
+      {label:"Energy", val:Math.round(t.k) + " kcal", pct:t.k/2000*100, peach:false},
+      {label:"Protein", val:r1(t.p) + " g", pct:t.p/50*100, peach:false},
+      {label:"Carbs", val:r1(t.c) + " g", pct:t.c/275*100, peach:true},
+      {label:"Fat", val:r1(t.f) + " g", pct:t.f/70*100, peach:true},
+      {label:"Fibre", val:r1(t.fb) + " g", pct:t.fb/30*100, peach:false}
+    ];
+    document.getElementById("nutri-rows").innerHTML = rows.map(function(r){
+      var w = Math.min(100, Math.round(r.pct));
+      return '<div class="nrow"><span>' + r.label + '</span><div class="nbar"><div class="nfill' + (r.peach ? " peach" : "") + '" style="width:' + w + '%"></div></div><span>' + r.val + ' · ' + w + '%</span></div>';
+    }).join("");
+    var listEl = document.getElementById("plate-list");
+    if(names.length === 0){ listEl.innerHTML = '<p class="note">Nothing yet — tap a food above, or try a sample plate.</p>'; }
+    else {
+      listEl.innerHTML = "";
+      names.forEach(function(n){
+        var it = FOOD[n]; var q = state.plateQty[n];
+        var row = document.createElement("div"); row.className = "sel-item";
+        var left = document.createElement("div");
+        left.innerHTML = "<strong>" + n + "</strong><br><span class=\"meta\">" + it.s + " · " + Math.round(it.k*q) + " kcal · protein " + r1(it.p*q) + " g · fibre " + r1(it.fb*q) + " g</span>";
+        var qty = document.createElement("div"); qty.className = "qty";
+        var minus = document.createElement("button"); minus.type = "button"; minus.className = "qbtn"; minus.textContent = "−";
+        minus.setAttribute("aria-label", "Less " + n);
+        minus.addEventListener("click", function(){
+          var next = JSON.parse(JSON.stringify(state));
+          next.plateQty[n] = r1(next.plateQty[n] - 0.5);
+          if(next.plateQty[n] <= 0){ delete next.plateQty[n]; }
+          save(next);
+        });
+        var val = document.createElement("span"); val.className = "qval"; val.textContent = "× " + fmtQty(q);
+        var plus = document.createElement("button"); plus.type = "button"; plus.className = "qbtn"; plus.textContent = "+";
+        plus.setAttribute("aria-label", "More " + n);
+        plus.addEventListener("click", function(){
+          var next = JSON.parse(JSON.stringify(state));
+          next.plateQty[n] = r1(next.plateQty[n] + 0.5);
+          save(next);
+        });
+        qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
+        row.appendChild(left); row.appendChild(qty);
+        listEl.appendChild(row);
+      });
+    }
+    var fb = document.getElementById("plate-feedback");
+    if(names.length === 0){ fb.textContent = "Start tapping foods — your plate will fill up here."; }
+    else {
+      var tips = [];
+      if(has.veg && has.protein && has.grain && t.p >= 15 && t.fb >= 8){ tips.push("That’s a balanced plate: colour, protein, energy and fibre together. Lovely work."); }
+      else {
+        if(!has.veg) tips.push("Add colour — vegetables or fruit bring fibre and micronutrients.");
+        if(!has.protein) tips.push("Add a protein (egg, dal, curd, soya) to stay full longer.");
+        else if(t.p < 15) tips.push("Protein looks light — one more protein food would help you stay full.");
+        if(!has.grain) tips.push("Add a grain for steady energy.");
+        if(t.fb < 8) tips.push("Fibre could be higher — vegetables, dal or whole grains help digestion.");
+      }
+      if(t.k > 0 && t.k < 350) tips.push("This is a light plate — perfect as a snack or small meal.");
+      if(t.k > 900) tips.push("That’s a big plate — try smaller portions of grains or fats if you want it lighter.");
+      fb.textContent = tips.join(" ");
+    }
+    document.querySelectorAll(".day").forEach(function(b, idx){
+      b.setAttribute("aria-pressed", state.journal[idx] ? "true" : "false");
+    });
+    var count = state.journal.filter(Boolean).length;
+    document.getElementById("journal-feedback").textContent =
+      count === 0 ? "Day one is the hardest. Start today." :
+      count < 7 ? count + " day" + (count === 1 ? "" : "s") + " of showing up. Keep going — gentle counts." :
+      "Seven days of showing up. That’s not luck, that’s a habit being born.";
+    document.querySelectorAll(".myth").forEach(function(card, idx){
+      var open = state.mythsOpen.indexOf(idx) >= 0;
+      card.classList.toggle("open", open);
+      card.querySelector("button").textContent = open ? "Hide answer" : "Reveal answer";
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>
